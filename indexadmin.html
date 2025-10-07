@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel - Elegant Store</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #f4f6f8;
+    }
+    header {
+      background-color: #34495e;
+      color: white;
+      text-align: center;
+      padding: 25px 0;
+    }
+    nav {
+      background-color: #2c3e50;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: #ecf0f1;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #1abc9c;
+    }
+    .admin-container {
+      max-width: 1000px;
+      margin: 40px auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+      text-align: left;
+    }
+    th {
+      background-color: #ecf0f1;
+    }
+    .actions button {
+      padding: 6px 12px;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-right: 5px;
+    }
+    .edit-btn {
+      background-color: #3498db;
+    }
+    .delete-btn {
+      background-color: #e74c3c;
+    }
+    footer {
+      background-color: #34495e;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+    img {
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Admin Panel - Elegant Store</h1>
+</header>
+
+<nav>
+  <a href="index.html">Back to Store</a>
+  <a href="admin.html">Admin Home</a>
+</nav>
+
+<div class="admin-container">
+  <h2>Product Management</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Image</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td><img src="https://via.placeholder.com/80" width="80" alt="Product 1"/></td>
+        <td>Elegant Watch</td>
+        <td>$120.00</td>
+        <td class="actions">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td><img src="https://via.placeholder.com/80" width="80" alt="Product 2"/></td>
+        <td>Leather Shoes</td>
+        <td>$89.99</td>
+        <td class="actions">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td><img src="https://via.placeholder.com/80" width="80" alt="Product 3"/></td>
+        <td>Casual Jacket</td>
+        <td>$149.00</td>
+        <td class="actions">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<footer>
+  &copy; 2025 Elegant Store Admin Panel.
+</footer>
+
+</body>
+</html>
